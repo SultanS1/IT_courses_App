@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/rounded_bg_16dp"
+    android:layout_marginVertical="@dimen/dp_1x"
+    android:paddingBottom="@dimen/dp_2x">
+    
+    <androidx.cardview.widget.CardView
+        android:id="@+id/bannerImageContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="114dp"
+        app:cardCornerRadius="@dimen/dp_2x"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/cover"
+            android:scaleType="centerCrop" />
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/rateTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="4.9"
+        android:elevation="4dp"
+        android:drawableStart="@drawable/ic_star_fill"
+        android:drawablePadding="@dimen/_4dp"
+        android:paddingHorizontal="@dimen/_6dp"
+        android:paddingVertical="@dimen/_4dp"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:fontFamily="@font/roboto"
+        android:background="@drawable/rounded_bg_12dp"
+        android:layout_marginStart="@dimen/dp_1x"
+        android:layout_marginBottom="@dimen/dp_1x"
+        app:layout_constraintBottom_toBottomOf="@id/bannerImageContainer"
+        app:layout_constraintStart_toStartOf="@id/bannerImageContainer"/>
+
+    <TextView
+        android:id="@+id/dateTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="22 Мая 2024"
+        android:elevation="4dp"
+        android:paddingHorizontal="@dimen/_6dp"
+        android:paddingVertical="@dimen/_4dp"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:fontFamily="@font/roboto"
+        android:background="@drawable/rounded_bg_12dp"
+        android:layout_marginStart="@dimen/_4dp"
+        android:layout_marginBottom="@dimen/dp_1x"
+        app:layout_constraintBottom_toBottomOf="@id/bannerImageContainer"
+        app:layout_constraintStart_toEndOf="@id/rateTextView"/>
+
+    <ImageView
+        android:id="@+id/addFavouritesButton"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_bookmark"
+        android:elevation="@dimen/_4dp"
+        android:background="@drawable/rounded_bg_12dp"
+        android:padding="@dimen/_6dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="@dimen/dp_1x"/>
+
+    <TextView
+        android:id="@+id/bannerTitleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:ellipsize="end"
+        tools:text="Java-разработчик с нуля"
+        android:fontFamily="@font/roboto_medium"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/bannerImageContainer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="@dimen/dp_2x"
+        android:layout_marginTop="@dimen/dp_2x"/>
+
+    <TextView
+        android:id="@+id/bannerDescriptionTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:ellipsize="end"
+        tools:text="Освойте backend-разработку и программирование на Java, фреймворки..."
+        android:fontFamily="@font/roboto_light"
+        android:textSize="12sp"
+        android:textColor="@color/hint_color"
+        app:layout_constraintTop_toBottomOf="@id/bannerTitleTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="@dimen/dp_2x"
+        android:layout_marginTop="@dimen/_12dp"/>
+
+    <TextView
+        android:id="@+id/priceTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dp_2x"
+        android:layout_marginTop="@dimen/_10dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/roboto_medium"
+        android:maxLines="1"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@+id/detailsTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bannerDescriptionTextView"
+        tools:text="999 ₽" />
+
+    <TextView
+        android:id="@+id/detailsTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dp_2x"
+        android:ellipsize="end"
+        android:fontFamily="@font/roboto_medium"
+        android:maxLines="1"
+        android:textColor="@color/green"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/priceTextView"
+        app:layout_constraintBottom_toBottomOf="@id/priceTextView"
+        android:text="Подробнее"
+        android:drawableEnd="@drawable/ic_arrow_right_short_fill"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

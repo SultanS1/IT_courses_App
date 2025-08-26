@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.IT_courses" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/green</item>
+        <item name="android:statusBarColor">@color/main_app_color</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorSurface">@color/white</item>
+
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+
+    <style name="Theme.IT_courses" parent="Base.Theme.IT_courses" />
+</resources>

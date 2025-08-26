@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/auth_feature_nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="test.com.presentation_auth.login.LoginFragment"
+        android:label="LoginFragment" />
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="test.com.presentation_auth.forgot_password.ForgotPasswordFragment"
+        android:label="ForgotPasswordFragment" />
+    <fragment
+        android:id="@+id/registrationFragment"
+        android:name="test.com.presentation_auth.registration.RegistrationFragment"
+        android:label="RegistrationFragment" />
+</navigation>

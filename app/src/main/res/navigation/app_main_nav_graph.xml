@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/app_main_nav_graph"
+    app:startDestination="@id/authFeatureFragment">
+
+    <fragment
+        android:id="@+id/authFeatureFragment"
+        android:name="test.com.presentation_auth.AuthFeatureFragment"
+        android:label="AuthFeatureFragment" >
+        <action
+            android:id="@+id/action_authFeatureFragment_to_mainFeatureFragment"
+            app:destination="@id/mainFeatureFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/mainFeatureFragment"
+        android:name="test.com.presentation_main.MainFeatureFragment"
+        android:label="MainFeatureFragment" />
+    <fragment
+        android:id="@+id/onboardingFeatureFragment"
+        android:name="test.com.presentation_onboarding.OnboardingFeatureFragment"
+        android:label="OnboardingFeatureFragment" />
+</navigation>

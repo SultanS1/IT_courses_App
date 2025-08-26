@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_app_color"
+    android:paddingHorizontal="@dimen/dp_2x"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/roboto_light"
+        android:text="@string/login"
+        android:textColor="@android:color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="100dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="@dimen/_28dp"
+        android:fontFamily="@font/roboto"
+        android:text="@string/email"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/emailField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_bg_30dp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="11dp"
+        android:maxLines="1"
+        android:hint="@string/example_gmail_com"
+        android:fontFamily="@font/roboto_light"
+        android:inputType="textEmailAddress"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:textColorHint="@color/hint_color"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="@dimen/dp_2x"
+        android:fontFamily="@font/roboto"
+        android:text="@string/password"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/passwordField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_bg_30dp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="11dp"
+        android:maxLines="1"
+        android:textSize="14sp"
+        android:hint="@string/type_password"
+        android:fontFamily="@font/roboto_light"
+        android:inputType="textPassword"
+        android:textColor="@color/white"
+        android:textColorHint="@color/hint_color"/>
+
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_3x"
+        android:background="@drawable/rounded_bg_30dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/login"
+        android:textColor="@color/white"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        android:fontFamily="@font/roboto"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_2x">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/don_t_have_account"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/roboto_medium"/>
+
+        <TextView
+            android:id="@+id/registrationButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/registration"
+            android:textSize="12sp"
+            android:textColor="@color/green"
+            android:fontFamily="@font/roboto_medium"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_1x">
+
+        <TextView
+            android:id="@+id/forgotPasswordButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/forgot_password"
+            android:textSize="12sp"
+            android:textColor="@color/green"
+            android:fontFamily="@font/roboto_medium"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/stroke_color"
+        android:layout_marginTop="@dimen/dp_4x"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_1x">
+
+        <ImageButton
+            android:id="@+id/vkButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingVertical="@dimen/_12dp"
+            android:layout_marginTop="@dimen/dp_3x"
+            android:src="@drawable/ic_vk"
+            android:background="@drawable/rounded_bg_30dp"
+            android:backgroundTint="@color/vk_color"
+            android:scaleType="centerInside"
+            android:layout_marginEnd="@dimen/dp_1x"/>
+
+        <ImageButton
+            android:id="@+id/odnoklassnikiButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingVertical="7dp"
+            android:layout_marginTop="@dimen/dp_3x"
+            android:src="@drawable/ic_odnoklassniki"
+            android:background="@drawable/rounded_bg_30dp"
+            android:backgroundTint="@color/odnoklassniki_color"
+            android:scaleType="centerInside"
+            android:layout_marginStart="@dimen/dp_1x"/>
+
+    </LinearLayout>
+
+</LinearLayout>
